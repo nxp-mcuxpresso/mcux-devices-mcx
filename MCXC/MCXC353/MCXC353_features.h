@@ -722,6 +722,8 @@
 
 /* WUU module features */
 
+/* @brief Has DE register. */
+#define FSL_FEATURE_WUU_HAS_DE (0)
 /* @brief Has MF register. */
 #define FSL_FEATURE_WUU_HAS_MF (0)
 

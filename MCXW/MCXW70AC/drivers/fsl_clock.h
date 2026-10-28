@@ -383,7 +383,6 @@ typedef enum _scg_sys_clk
 {
     kSCG_SysClkSlow,     /*!< System slow clock. */
     kSCG_SysClkBus,      /*!< Bus clock.         */
-    kSCG_SysClkPlatform, /*!< Platform clock.    */
     kSCG_SysClkCore,     /*!< Core0 clock.       */
     kSCG_SysClkCore1,    /*!< Core1 clock.       */
 } scg_sys_clk_t;

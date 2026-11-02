@@ -4,9 +4,9 @@
 **                          MCXW70ACMMP
 **
 **     Compiler:            IAR ANSI C/C++ Compiler for ARM
-**     Reference manual:    Rev. 1, 2026-07-08
+**     Reference manual:    Rev. 2 DraftA, 2026-10-20
 **     Version:             rev. 1.0, 2026-01-09
-**     Build:               b261022
+**     Build:               b261030
 **
 **     Abstract:
 **         Linker file for the IAR ANSI C/C++ Compiler for ARM

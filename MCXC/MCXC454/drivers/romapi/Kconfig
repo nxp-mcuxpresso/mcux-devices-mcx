@@ -1,0 +1,13 @@
+# Copyright 2026 NXP
+# All rights reserved.
+#
+# SPDX-License-Identifier: BSD-3-Clause
+
+config MCUX_HAS_COMPONENT_driver.romapi
+    bool
+    default y
+
+config MCUX_COMPONENT_driver.romapi
+    bool "romapi"
+    select MCUX_COMPONENT_driver.common
+    depends on MCUX_HAS_COMPONENT_driver.romapi

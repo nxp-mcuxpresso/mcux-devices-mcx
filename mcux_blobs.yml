@@ -2,7 +2,7 @@
 # Bulk-regenerate a filtered slice with gen_mcux_blobs.py; for a single
 # new/changed blob use `west blobs update <file>` (see -h for both).
 # fetcher: git   revision: main
-# entries: 225
+# entries: 229
 blobs:
   - path: devices/MCX/MCXA/MCXA132/arm/MCXA15X_64.FLM
     sha256: d62622cb2027eabe848a77223d6124c24c713017a143b86745cf2d24c1e362a7
@@ -1074,6 +1074,26 @@ blobs:
     repo-path: MCXC/MCXC162/arm/FLASH_DATA.FLM
     revision: main
     description: mcux-devices-mcx prebuilt FLASH_DATA.FLM
+  - path: devices/MCX/MCXC/MCXC163/arm/FLASH_128.FLM
+    sha256: 472f460043f5edc871f86d9eeb9f90466947fe023fa6eff8fd3eba9b0a5f4967
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: MCXC/MCXC163/arm/FLASH_128.FLM
+    revision: main
+    description: mcux-devices-mcx blob FLASH_128.FLM
+  - path: devices/MCX/MCXC/MCXC164/arm/FLASH_256.FLM
+    sha256: 697706cf2f324e473568da78a44f8de9701b8565531800fe1c26d1156432179c
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: MCXC/MCXC164/arm/FLASH_256.FLM
+    revision: main
+    description: mcux-devices-mcx blob FLASH_256.FLM
   - path: devices/MCX/MCXC/MCXC242/arm/MK_P64_48MHZ_MCXC242.FLM
     sha256: 75f26b05600b70f2cd1f51ebe28308eee42d274b071a91daac59072f4a25c4fa
     type: img
@@ -1164,6 +1184,26 @@ blobs:
     repo-path: MCXC/MCXC444/arm/MK_P256_48MHZ_MCXC444.FLM
     revision: main
     description: mcux-devices-mcx prebuilt MK_P256_48MHZ_MCXC444.FLM
+  - path: devices/MCX/MCXC/MCXC453/arm/FLASH_128.FLM
+    sha256: 472f460043f5edc871f86d9eeb9f90466947fe023fa6eff8fd3eba9b0a5f4967
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: MCXC/MCXC453/arm/FLASH_128.FLM
+    revision: main
+    description: mcux-devices-mcx blob FLASH_128.FLM
+  - path: devices/MCX/MCXC/MCXC454/arm/FLASH_256.FLM
+    sha256: 697706cf2f324e473568da78a44f8de9701b8565531800fe1c26d1156432179c
+    type: img
+    version: 1.0
+    license-path: ../COPYING-BSD-3
+    fetcher: git
+    url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
+    repo-path: MCXC/MCXC454/arm/FLASH_256.FLM
+    revision: main
+    description: mcux-devices-mcx blob FLASH_256.FLM
   - path: devices/MCX/MCXE/MCXE245/arm/MCXE245_P512_4KB_SEC.FLM
     sha256: bd7fab32fd801508a9b30bb31a389acdfdaee21cc2e820d364ea10898ed1b099
     type: img

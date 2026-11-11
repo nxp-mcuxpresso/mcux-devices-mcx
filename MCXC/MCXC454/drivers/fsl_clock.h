@@ -343,7 +343,7 @@ typedef enum _clock_attach_id
     kFRO_LF_DIV_to_ADC = CLK_ATTACH_MUX(kCLOCK_SelADC, 0U),         /*!< Attach FRO_LF_DIV to ADC. */
     kFRO_HF_to_ADC     = CLK_ATTACH_MUX(kCLOCK_SelADC, 1U),         /*!< Attach FRO_HF to ADC.     */
     kCLK_IN_to_ADC     = CLK_ATTACH_MUX(kCLOCK_SelADC, 3U),         /*!< Attach CLK_IN to ADC.     */
-    kCLK_1M_to_ADC     = CLK_ATTACH_MUX(kCLOCK_SelADC, 5U),         /*!< Attach CLK_1M to ADC.     */
+    kCLK_48M_to_ADC    = CLK_ATTACH_MUX(kCLOCK_SelADC, 4U),         /*!< Attach CLK_48M to ADC.    */
     kNONE_to_ADC       = CLK_ATTACH_MUX(kCLOCK_SelADC, 7U),         /*!< Attach NONE to ADC.       */
 
     kFRO_LF_DIV_to_CMP0 = CLK_ATTACH_MUX(kCLOCK_SelCMP0, 0U),       /*!< Attach FRO_LF_DIV to CMP0. */

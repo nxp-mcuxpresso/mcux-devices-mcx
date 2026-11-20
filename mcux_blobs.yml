@@ -1,7 +1,7 @@
 # mcux_blobs.yml. DO NOT hand-edit sha256 values directly.
 # Bulk-regenerate a filtered slice with gen_mcux_blobs.py; for a single
 # new/changed blob use `west blobs update <file>` (see -h for both).
-# fetcher: git   revision: main
+# fetcher: git   revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
 # entries: 229
 blobs:
   - path: devices/MCX/MCXA/MCXA132/arm/MCXA15X_64.FLM
@@ -12,7 +12,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA132/arm/MCXA15X_64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_64.FLM
   - path: devices/MCX/MCXA/MCXA133/arm/MCXA15X_128.FLM
     sha256: e1b2a878e6903a93a894c4b0405e95d6a2226df41eddaebc8cb7e628e025c8ff
@@ -22,7 +22,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA133/arm/MCXA15X_128.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_128.FLM
   - path: devices/MCX/MCXA/MCXA142/arm/MCXA15X_64.FLM
     sha256: d62622cb2027eabe848a77223d6124c24c713017a143b86745cf2d24c1e362a7
@@ -32,7 +32,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA142/arm/MCXA15X_64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_64.FLM
   - path: devices/MCX/MCXA/MCXA143/arm/MCXA15X_128.FLM
     sha256: e1b2a878e6903a93a894c4b0405e95d6a2226df41eddaebc8cb7e628e025c8ff
@@ -42,7 +42,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA143/arm/MCXA15X_128.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_128.FLM
   - path: devices/MCX/MCXA/MCXA144/arm/MCXA15X_256.FLM
     sha256: c40b691793482730b6e623d93dbf92501b7c4ccca7c1f0c5b45afad52f79b254
@@ -52,7 +52,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA144/arm/MCXA15X_256.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_256.FLM
   - path: devices/MCX/MCXA/MCXA145/arm/MCXA15X_512.FLM
     sha256: d713161ea10030f1f538711f8c9762032e580f22048262567cbbe591e6dfd3d6
@@ -62,7 +62,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA145/arm/MCXA15X_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_512.FLM
   - path: devices/MCX/MCXA/MCXA146/arm/MCXA15X_1024.FLM
     sha256: f1eda63245c4384293c50d9941ccae8981e9c4f0baeb79afff81903cc0c42f60
@@ -72,7 +72,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA146/arm/MCXA15X_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_1024.FLM
   - path: devices/MCX/MCXA/MCXA152/arm/MCXA15X_64.FLM
     sha256: d62622cb2027eabe848a77223d6124c24c713017a143b86745cf2d24c1e362a7
@@ -82,7 +82,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA152/arm/MCXA15X_64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_64.FLM
   - path: devices/MCX/MCXA/MCXA153/arm/MCXA15X_128.FLM
     sha256: e1b2a878e6903a93a894c4b0405e95d6a2226df41eddaebc8cb7e628e025c8ff
@@ -92,7 +92,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA153/arm/MCXA15X_128.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_128.FLM
   - path: devices/MCX/MCXA/MCXA154/arm/MCXA15X_256.FLM
     sha256: c40b691793482730b6e623d93dbf92501b7c4ccca7c1f0c5b45afad52f79b254
@@ -102,7 +102,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA154/arm/MCXA15X_256.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_256.FLM
   - path: devices/MCX/MCXA/MCXA155/arm/MCXA15X_512.FLM
     sha256: d713161ea10030f1f538711f8c9762032e580f22048262567cbbe591e6dfd3d6
@@ -112,7 +112,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA155/arm/MCXA15X_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_512.FLM
   - path: devices/MCX/MCXA/MCXA156/arm/MCXA15X_1024.FLM
     sha256: f1eda63245c4384293c50d9941ccae8981e9c4f0baeb79afff81903cc0c42f60
@@ -122,7 +122,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA156/arm/MCXA15X_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA15X_1024.FLM
   - path: devices/MCX/MCXA/MCXA173/arm/MCXA_128.FLM
     sha256: dee271c1581ed8a5f9bf73b7e86ecdc726c43161267df47ce2e2c6e2877e7ee4
@@ -132,7 +132,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA173/arm/MCXA_128.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_128.FLM
   - path: devices/MCX/MCXA/MCXA174/arm/MCXA_256.FLM
     sha256: 76cdf47cb1c9d6058663df72752835109302c1bc68b8d359b12919cd16f71e7b
@@ -142,7 +142,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA174/arm/MCXA_256.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_256.FLM
   - path: devices/MCX/MCXA/MCXA175/arm/MCXA_512.FLM
     sha256: a3b37c8691c816c1469e2a5900ceda6f5dee87d9ef9a3ca8839e332dbacf3492
@@ -152,7 +152,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA175/arm/MCXA_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_512.FLM
   - path: devices/MCX/MCXA/MCXA176/arm/MCXA_1024.FLM
     sha256: 5c0c47214fd339af89baa60c6d9eefa1b904cbbec346d66d69d89908ba2b4e14
@@ -162,7 +162,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA176/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA185/arm/MCXA_512.FLM
     sha256: a3b37c8691c816c1469e2a5900ceda6f5dee87d9ef9a3ca8839e332dbacf3492
@@ -172,7 +172,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA185/arm/MCXA_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_512.FLM
   - path: devices/MCX/MCXA/MCXA186/arm/MCXA_1024.FLM
     sha256: 5c0c47214fd339af89baa60c6d9eefa1b904cbbec346d66d69d89908ba2b4e14
@@ -182,7 +182,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA186/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA255/arm/MCXA_512.FLM
     sha256: a3b37c8691c816c1469e2a5900ceda6f5dee87d9ef9a3ca8839e332dbacf3492
@@ -192,7 +192,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA255/arm/MCXA_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_512.FLM
   - path: devices/MCX/MCXA/MCXA256/arm/MCXA_1024.FLM
     sha256: 5c0c47214fd339af89baa60c6d9eefa1b904cbbec346d66d69d89908ba2b4e14
@@ -202,7 +202,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA256/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA265/arm/MCXA_512.FLM
     sha256: a3b37c8691c816c1469e2a5900ceda6f5dee87d9ef9a3ca8839e332dbacf3492
@@ -212,7 +212,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA265/arm/MCXA_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_512.FLM
   - path: devices/MCX/MCXA/MCXA266/arm/MCXA_1024.FLM
     sha256: 5c0c47214fd339af89baa60c6d9eefa1b904cbbec346d66d69d89908ba2b4e14
@@ -222,7 +222,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA266/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA286/arm/MCXA_1024.FLM
     sha256: ebe571ae668103128553886fb7196398372e3c06e071bfc13eb6352bd686da2f
@@ -232,7 +232,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA286/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA286/arm/MCXA_1024_S.FLM
     sha256: cedf02f13ea8bab58d964d0d21c960b725110ec75f16dadbe8a11617c53dc9b1
@@ -242,7 +242,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA286/arm/MCXA_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024_S.FLM
   - path: devices/MCX/MCXA/MCXA286/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -252,7 +252,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA286/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA286/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -262,7 +262,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA286/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA286/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -272,7 +272,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA286/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA286/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -282,7 +282,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA286/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA287/arm/MCXA_2048.FLM
     sha256: 89b009793a0b05d818bea833be80e78227a1a856298ea62b7c956a9b360edf42
@@ -292,7 +292,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA287/arm/MCXA_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048.FLM
   - path: devices/MCX/MCXA/MCXA287/arm/MCXA_2048_S.FLM
     sha256: 684c84e2cc6a083c4a852ad506af1e584ef5fe10246576809a8e1e800bd66136
@@ -302,7 +302,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA287/arm/MCXA_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048_S.FLM
   - path: devices/MCX/MCXA/MCXA287/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -312,7 +312,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA287/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA287/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -322,7 +322,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA287/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA287/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -332,7 +332,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA287/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA287/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -342,7 +342,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA287/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA343/arm/MCXA_128.FLM
     sha256: dee271c1581ed8a5f9bf73b7e86ecdc726c43161267df47ce2e2c6e2877e7ee4
@@ -352,7 +352,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA343/arm/MCXA_128.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_128.FLM
   - path: devices/MCX/MCXA/MCXA344/arm/MCXA_256.FLM
     sha256: 76cdf47cb1c9d6058663df72752835109302c1bc68b8d359b12919cd16f71e7b
@@ -362,7 +362,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA344/arm/MCXA_256.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_256.FLM
   - path: devices/MCX/MCXA/MCXA345/arm/MCXA_512.FLM
     sha256: a3b37c8691c816c1469e2a5900ceda6f5dee87d9ef9a3ca8839e332dbacf3492
@@ -372,7 +372,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA345/arm/MCXA_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_512.FLM
   - path: devices/MCX/MCXA/MCXA346/arm/MCXA_1024.FLM
     sha256: 5c0c47214fd339af89baa60c6d9eefa1b904cbbec346d66d69d89908ba2b4e14
@@ -382,7 +382,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA346/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA355/arm/MCXA_512.FLM
     sha256: a3b37c8691c816c1469e2a5900ceda6f5dee87d9ef9a3ca8839e332dbacf3492
@@ -392,7 +392,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA355/arm/MCXA_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_512.FLM
   - path: devices/MCX/MCXA/MCXA356/arm/MCXA_1024.FLM
     sha256: 5c0c47214fd339af89baa60c6d9eefa1b904cbbec346d66d69d89908ba2b4e14
@@ -402,7 +402,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA356/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA365/arm/MCXA_512.FLM
     sha256: a3b37c8691c816c1469e2a5900ceda6f5dee87d9ef9a3ca8839e332dbacf3492
@@ -412,7 +412,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA365/arm/MCXA_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_512.FLM
   - path: devices/MCX/MCXA/MCXA366/arm/MCXA_1024.FLM
     sha256: 5c0c47214fd339af89baa60c6d9eefa1b904cbbec346d66d69d89908ba2b4e14
@@ -422,7 +422,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA366/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA456/arm/MCXA_1024.FLM
     sha256: ebe571ae668103128553886fb7196398372e3c06e071bfc13eb6352bd686da2f
@@ -432,7 +432,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA456/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA456/arm/MCXA_1024_S.FLM
     sha256: cedf02f13ea8bab58d964d0d21c960b725110ec75f16dadbe8a11617c53dc9b1
@@ -442,7 +442,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA456/arm/MCXA_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024_S.FLM
   - path: devices/MCX/MCXA/MCXA456/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -452,7 +452,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA456/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA456/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -462,7 +462,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA456/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA456/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -472,7 +472,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA456/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA456/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -482,7 +482,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA456/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA457/arm/MCXA_2048.FLM
     sha256: 89b009793a0b05d818bea833be80e78227a1a856298ea62b7c956a9b360edf42
@@ -492,7 +492,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA457/arm/MCXA_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048.FLM
   - path: devices/MCX/MCXA/MCXA457/arm/MCXA_2048_S.FLM
     sha256: 684c84e2cc6a083c4a852ad506af1e584ef5fe10246576809a8e1e800bd66136
@@ -502,7 +502,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA457/arm/MCXA_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048_S.FLM
   - path: devices/MCX/MCXA/MCXA457/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -512,7 +512,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA457/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA457/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -522,7 +522,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA457/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA457/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -532,7 +532,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA457/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA457/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -542,7 +542,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA457/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA536/arm/MCXA_1024.FLM
     sha256: ebe571ae668103128553886fb7196398372e3c06e071bfc13eb6352bd686da2f
@@ -552,7 +552,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA536/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA536/arm/MCXA_1024_S.FLM
     sha256: cedf02f13ea8bab58d964d0d21c960b725110ec75f16dadbe8a11617c53dc9b1
@@ -562,7 +562,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA536/arm/MCXA_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024_S.FLM
   - path: devices/MCX/MCXA/MCXA536/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -572,7 +572,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA536/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA536/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -582,7 +582,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA536/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA536/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -592,7 +592,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA536/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA536/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -602,7 +602,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA536/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA537/arm/MCXA_2048.FLM
     sha256: 89b009793a0b05d818bea833be80e78227a1a856298ea62b7c956a9b360edf42
@@ -612,7 +612,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA537/arm/MCXA_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048.FLM
   - path: devices/MCX/MCXA/MCXA537/arm/MCXA_2048_S.FLM
     sha256: 684c84e2cc6a083c4a852ad506af1e584ef5fe10246576809a8e1e800bd66136
@@ -622,7 +622,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA537/arm/MCXA_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048_S.FLM
   - path: devices/MCX/MCXA/MCXA537/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -632,7 +632,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA537/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA537/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -642,7 +642,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA537/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA537/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -652,7 +652,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA537/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA537/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -662,7 +662,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA537/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA556/arm/MCXA_1024.FLM
     sha256: ebe571ae668103128553886fb7196398372e3c06e071bfc13eb6352bd686da2f
@@ -672,7 +672,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA556/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA556/arm/MCXA_1024_S.FLM
     sha256: cedf02f13ea8bab58d964d0d21c960b725110ec75f16dadbe8a11617c53dc9b1
@@ -682,7 +682,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA556/arm/MCXA_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024_S.FLM
   - path: devices/MCX/MCXA/MCXA556/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -692,7 +692,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA556/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA556/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -702,7 +702,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA556/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA556/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -712,7 +712,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA556/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA556/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -722,7 +722,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA556/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA557/arm/MCXA_2048.FLM
     sha256: 89b009793a0b05d818bea833be80e78227a1a856298ea62b7c956a9b360edf42
@@ -732,7 +732,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA557/arm/MCXA_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048.FLM
   - path: devices/MCX/MCXA/MCXA557/arm/MCXA_2048_S.FLM
     sha256: 684c84e2cc6a083c4a852ad506af1e584ef5fe10246576809a8e1e800bd66136
@@ -742,7 +742,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA557/arm/MCXA_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048_S.FLM
   - path: devices/MCX/MCXA/MCXA557/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -752,7 +752,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA557/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA557/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -762,7 +762,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA557/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA557/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -772,7 +772,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA557/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA557/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -782,7 +782,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA557/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA566/arm/MCXA_1024.FLM
     sha256: ebe571ae668103128553886fb7196398372e3c06e071bfc13eb6352bd686da2f
@@ -792,7 +792,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA566/arm/MCXA_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024.FLM
   - path: devices/MCX/MCXA/MCXA566/arm/MCXA_1024_S.FLM
     sha256: cedf02f13ea8bab58d964d0d21c960b725110ec75f16dadbe8a11617c53dc9b1
@@ -802,7 +802,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA566/arm/MCXA_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_1024_S.FLM
   - path: devices/MCX/MCXA/MCXA566/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -812,7 +812,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA566/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA566/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -822,7 +822,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA566/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA566/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -832,7 +832,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA566/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA566/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -842,7 +842,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA566/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA567/arm/MCXA_2048.FLM
     sha256: 89b009793a0b05d818bea833be80e78227a1a856298ea62b7c956a9b360edf42
@@ -852,7 +852,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA567/arm/MCXA_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048.FLM
   - path: devices/MCX/MCXA/MCXA567/arm/MCXA_2048_S.FLM
     sha256: 684c84e2cc6a083c4a852ad506af1e584ef5fe10246576809a8e1e800bd66136
@@ -862,7 +862,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA567/arm/MCXA_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048_S.FLM
   - path: devices/MCX/MCXA/MCXA567/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -872,7 +872,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA567/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA567/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -882,7 +882,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA567/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA567/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -892,7 +892,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA567/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA567/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -902,7 +902,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA567/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXA/MCXA577/arm/MCXA_2048.FLM
     sha256: 89b009793a0b05d818bea833be80e78227a1a856298ea62b7c956a9b360edf42
@@ -912,7 +912,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA577/arm/MCXA_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048.FLM
   - path: devices/MCX/MCXA/MCXA577/arm/MCXA_2048_S.FLM
     sha256: 684c84e2cc6a083c4a852ad506af1e584ef5fe10246576809a8e1e800bd66136
@@ -922,7 +922,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA577/arm/MCXA_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_2048_S.FLM
   - path: devices/MCX/MCXA/MCXA577/arm/MCXA_W25Q64.FLM
     sha256: 5c3cd6279c42a82149367409c6b60d3ff8f53a91bcabceab36c59bd16d69b06e
@@ -932,7 +932,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA577/arm/MCXA_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64.FLM
   - path: devices/MCX/MCXA/MCXA577/arm/MCXA_W25Q64_08.FLM
     sha256: af1c80485bf04d79809b9e68d22c02ce6d2e81041011e2b81f8c7ad7ffd0cea1
@@ -942,7 +942,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA577/arm/MCXA_W25Q64_08.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08.FLM
   - path: devices/MCX/MCXA/MCXA577/arm/MCXA_W25Q64_08_S.FLM
     sha256: e13c91ef92a508f0621529bda66d9765774d0c92b64a272739b28e0895573ced
@@ -952,7 +952,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA577/arm/MCXA_W25Q64_08_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_08_S.FLM
   - path: devices/MCX/MCXA/MCXA577/arm/MCXA_W25Q64_S.FLM
     sha256: f0c00dfb2306d5da3395cdc13cebd43aa614260523ce07515b1d4f8962248ef6
@@ -962,7 +962,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXA/MCXA577/arm/MCXA_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXA_W25Q64_S.FLM
   - path: devices/MCX/MCXC/MCXC041/arm/MK_P32_48MHZ_MCXC041.FLM
     sha256: 2e78fa21d7783d18210749e270ab882d128a61832bba92ffa8fb31342081d72a
@@ -972,7 +972,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC041/arm/MK_P32_48MHZ_MCXC041.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P32_48MHZ_MCXC041.FLM
   - path: devices/MCX/MCXC/MCXC141/arm/MK_P32_48MHZ_MCXC141.FLM
     sha256: 00dd6a98f04bfca17b598a15ff0964077f5f3ce3cacb2bf2f208cfcee04b0b7f
@@ -982,7 +982,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC141/arm/MK_P32_48MHZ_MCXC141.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P32_48MHZ_MCXC141.FLM
   - path: devices/MCX/MCXC/MCXC142/arm/MK_P64_48MHZ_MCXC142.FLM
     sha256: cddc9a3aeff614e0c1f45cee33ec396e9989c8335e911cdc8de0507dc1424fbb
@@ -992,7 +992,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC142/arm/MK_P64_48MHZ_MCXC142.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P64_48MHZ_MCXC142.FLM
   - path: devices/MCX/MCXC/MCXC143/arm/MK_P128_48MHZ_MCXC444.FLM
     sha256: 45dfc8ad2b13e74209e8e228a6540e3700863da94b9337dfdc4605148d5d6bb2
@@ -1002,7 +1002,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC143/arm/MK_P128_48MHZ_MCXC444.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P128_48MHZ_MCXC444.FLM
   - path: devices/MCX/MCXC/MCXC144/arm/MK_P256_48MHZ_MCXC444.FLM
     sha256: 574aa3530e73dbd72140b0c33eeba266f75f715adc4a93be24dede56e228ad85
@@ -1012,7 +1012,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC144/arm/MK_P256_48MHZ_MCXC444.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P256_48MHZ_MCXC444.FLM
   - path: devices/MCX/MCXC/MCXC151/arm/FLASH_32.FLM
     sha256: a07e354362556635f28a0c463558123c58ef41e4e2461e852e6474cbdf3e5a7b
@@ -1022,7 +1022,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC151/arm/FLASH_32.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_32.FLM
   - path: devices/MCX/MCXC/MCXC151/arm/FLASH_DATA.FLM
     sha256: 29b142b135c05071b2d10c8f293f0316c2ab2bca91257cd537d09165f75ddfeb
@@ -1032,7 +1032,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC151/arm/FLASH_DATA.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_DATA.FLM
   - path: devices/MCX/MCXC/MCXC161/arm/FLASH_64.FLM
     sha256: 6dd8f5125f223c25e706543bcd002669e281c8e5fca7270795f88059b358ce4e
@@ -1042,7 +1042,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC161/arm/FLASH_64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_64.FLM
   - path: devices/MCX/MCXC/MCXC161/arm/FLASH_DATA.FLM
     sha256: 29b142b135c05071b2d10c8f293f0316c2ab2bca91257cd537d09165f75ddfeb
@@ -1052,7 +1052,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC161/arm/FLASH_DATA.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_DATA.FLM
   - path: devices/MCX/MCXC/MCXC162/arm/FLASH_64.FLM
     sha256: 6dd8f5125f223c25e706543bcd002669e281c8e5fca7270795f88059b358ce4e
@@ -1062,7 +1062,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC162/arm/FLASH_64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_64.FLM
   - path: devices/MCX/MCXC/MCXC162/arm/FLASH_DATA.FLM
     sha256: 29b142b135c05071b2d10c8f293f0316c2ab2bca91257cd537d09165f75ddfeb
@@ -1072,7 +1072,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC162/arm/FLASH_DATA.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_DATA.FLM
   - path: devices/MCX/MCXC/MCXC163/arm/FLASH_128.FLM
     sha256: 472f460043f5edc871f86d9eeb9f90466947fe023fa6eff8fd3eba9b0a5f4967
@@ -1082,7 +1082,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC163/arm/FLASH_128.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx blob FLASH_128.FLM
   - path: devices/MCX/MCXC/MCXC164/arm/FLASH_256.FLM
     sha256: 697706cf2f324e473568da78a44f8de9701b8565531800fe1c26d1156432179c
@@ -1092,7 +1092,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC164/arm/FLASH_256.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx blob FLASH_256.FLM
   - path: devices/MCX/MCXC/MCXC242/arm/MK_P64_48MHZ_MCXC242.FLM
     sha256: 75f26b05600b70f2cd1f51ebe28308eee42d274b071a91daac59072f4a25c4fa
@@ -1102,7 +1102,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC242/arm/MK_P64_48MHZ_MCXC242.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P64_48MHZ_MCXC242.FLM
   - path: devices/MCX/MCXC/MCXC243/arm/MK_P128_48MHZ_MCXC444.FLM
     sha256: 40f4cb402571fe75e2ffc296c76e8cfd19c8b56975d7964a836c9481b7396e38
@@ -1112,7 +1112,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC243/arm/MK_P128_48MHZ_MCXC444.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P128_48MHZ_MCXC444.FLM
   - path: devices/MCX/MCXC/MCXC244/arm/MK_P256_48MHZ_MCXC444.FLM
     sha256: 9582f255aa3b645c13857810498436946d74b9a8b2fd4cf3fa8b53fc1dd08192
@@ -1122,7 +1122,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC244/arm/MK_P256_48MHZ_MCXC444.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P256_48MHZ_MCXC444.FLM
   - path: devices/MCX/MCXC/MCXC352/arm/FLASH_64.FLM
     sha256: fb82bfdab31320b3da7ab9873f465a4ecbdb5c918a60e311c65b68a5e7217bd5
@@ -1132,7 +1132,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC352/arm/FLASH_64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_64.FLM
   - path: devices/MCX/MCXC/MCXC352/arm/FLASH_IFR.FLM
     sha256: 8241641bdfc84466a522a8fa6a2d190e9988141af8248b98bef3026f3cdc654c
@@ -1142,7 +1142,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC352/arm/FLASH_IFR.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_IFR.FLM
   - path: devices/MCX/MCXC/MCXC353/arm/FLASH_128.FLM
     sha256: c5247676f4bf9ec777db3549359c0f0475a6e1f7fee4e666d0f01c62a4527015
@@ -1152,7 +1152,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC353/arm/FLASH_128.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_128.FLM
   - path: devices/MCX/MCXC/MCXC353/arm/FLASH_IFR.FLM
     sha256: 8241641bdfc84466a522a8fa6a2d190e9988141af8248b98bef3026f3cdc654c
@@ -1162,7 +1162,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC353/arm/FLASH_IFR.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt FLASH_IFR.FLM
   - path: devices/MCX/MCXC/MCXC443/arm/MK_P128_48MHZ_MCXC444.FLM
     sha256: 40f4cb402571fe75e2ffc296c76e8cfd19c8b56975d7964a836c9481b7396e38
@@ -1172,7 +1172,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC443/arm/MK_P128_48MHZ_MCXC444.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P128_48MHZ_MCXC444.FLM
   - path: devices/MCX/MCXC/MCXC444/arm/MK_P256_48MHZ_MCXC444.FLM
     sha256: 9582f255aa3b645c13857810498436946d74b9a8b2fd4cf3fa8b53fc1dd08192
@@ -1182,7 +1182,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC444/arm/MK_P256_48MHZ_MCXC444.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MK_P256_48MHZ_MCXC444.FLM
   - path: devices/MCX/MCXC/MCXC453/arm/FLASH_128.FLM
     sha256: 472f460043f5edc871f86d9eeb9f90466947fe023fa6eff8fd3eba9b0a5f4967
@@ -1192,7 +1192,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC453/arm/FLASH_128.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx blob FLASH_128.FLM
   - path: devices/MCX/MCXC/MCXC454/arm/FLASH_256.FLM
     sha256: 697706cf2f324e473568da78a44f8de9701b8565531800fe1c26d1156432179c
@@ -1202,7 +1202,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXC/MCXC454/arm/FLASH_256.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx blob FLASH_256.FLM
   - path: devices/MCX/MCXE/MCXE245/arm/MCXE245_P512_4KB_SEC.FLM
     sha256: bd7fab32fd801508a9b30bb31a389acdfdaee21cc2e820d364ea10898ed1b099
@@ -1212,7 +1212,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE245/arm/MCXE245_P512_4KB_SEC.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE245_P512_4KB_SEC.FLM
   - path: devices/MCX/MCXE/MCXE246/arm/MCXE246_P1024_4KB_SEC.FLM
     sha256: 6578376a3c255768a2433ced394fe7521d0b38018fec251bbf094803ca417da2
@@ -1222,7 +1222,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE246/arm/MCXE246_P1024_4KB_SEC.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE246_P1024_4KB_SEC.FLM
   - path: devices/MCX/MCXE/MCXE247/arm/MCXE247_P1536_4KB_SEC.FLM
     sha256: af20557360195230fa9780c62733cd3790064ec5592bc41faf595e74ed3c51b3
@@ -1232,7 +1232,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE247/arm/MCXE247_P1536_4KB_SEC.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE247_P1536_4KB_SEC.FLM
   - path: devices/MCX/MCXE/MCXE315/arm/MCXE31x_Code.FLM
     sha256: cf02e1bdb4df4bd82a05814e7e44bc43db65662138f11509928d841d3c59ac99
@@ -1242,7 +1242,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE315/arm/MCXE31x_Code.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE31x_Code.FLM
   - path: devices/MCX/MCXE/MCXE315/arm/MCXE31x_Data.FLM
     sha256: 0b4c6e799736717db50226c905a9feb4261812b9d628a3e23d9dc6b21d7d27cb
@@ -1252,7 +1252,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE315/arm/MCXE31x_Data.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE31x_Data.FLM
   - path: devices/MCX/MCXE/MCXE316/arm/MCXE31x_Code.FLM
     sha256: cf02e1bdb4df4bd82a05814e7e44bc43db65662138f11509928d841d3c59ac99
@@ -1262,7 +1262,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE316/arm/MCXE31x_Code.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE31x_Code.FLM
   - path: devices/MCX/MCXE/MCXE316/arm/MCXE31x_Data.FLM
     sha256: 0b4c6e799736717db50226c905a9feb4261812b9d628a3e23d9dc6b21d7d27cb
@@ -1272,7 +1272,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE316/arm/MCXE31x_Data.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE31x_Data.FLM
   - path: devices/MCX/MCXE/MCXE317/arm/MCXE31x_Code.FLM
     sha256: cf02e1bdb4df4bd82a05814e7e44bc43db65662138f11509928d841d3c59ac99
@@ -1282,7 +1282,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE317/arm/MCXE31x_Code.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE31x_Code.FLM
   - path: devices/MCX/MCXE/MCXE317/arm/MCXE31x_Data.FLM
     sha256: 0b4c6e799736717db50226c905a9feb4261812b9d628a3e23d9dc6b21d7d27cb
@@ -1292,7 +1292,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE317/arm/MCXE31x_Data.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE31x_Data.FLM
   - path: devices/MCX/MCXE/MCXE31B/arm/MCXE31x_Code.FLM
     sha256: cf02e1bdb4df4bd82a05814e7e44bc43db65662138f11509928d841d3c59ac99
@@ -1302,7 +1302,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE31B/arm/MCXE31x_Code.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE31x_Code.FLM
   - path: devices/MCX/MCXE/MCXE31B/arm/MCXE31x_Data.FLM
     sha256: 0b4c6e799736717db50226c905a9feb4261812b9d628a3e23d9dc6b21d7d27cb
@@ -1312,7 +1312,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE31B/arm/MCXE31x_Data.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE31x_Data.FLM
   - path: devices/MCX/MCXE/MCXE327/arm/MCXE32x_Code.FLM
     sha256: b5006175596455509190c64fb051563b74f5b9f5c4b133ac1cfe19ecf9e98182
@@ -1322,7 +1322,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE327/arm/MCXE32x_Code.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE32x_Code.FLM
   - path: devices/MCX/MCXE/MCXE327/arm/MCXE32x_Data.FLM
     sha256: 55541a269a6ea2acf0a88b1b53b85b534716b316dfe549fc1e342e3debc60d02
@@ -1332,7 +1332,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE327/arm/MCXE32x_Data.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE32x_Data.FLM
   - path: devices/MCX/MCXE/MCXE32B/arm/MCXE32x_Code.FLM
     sha256: b5006175596455509190c64fb051563b74f5b9f5c4b133ac1cfe19ecf9e98182
@@ -1342,7 +1342,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE32B/arm/MCXE32x_Code.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE32x_Code.FLM
   - path: devices/MCX/MCXE/MCXE32B/arm/MCXE32x_Data.FLM
     sha256: 55541a269a6ea2acf0a88b1b53b85b534716b316dfe549fc1e342e3debc60d02
@@ -1352,7 +1352,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXE/MCXE32B/arm/MCXE32x_Data.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXE32x_Data.FLM
   - path: devices/MCX/MCXL/MCXL142/arm/MCXL14X.FLM
     sha256: 457460a502275ae9f1797b4e818b4265285dae3596f1ecb67a7e5c76f9287d5c
@@ -1362,7 +1362,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL142/arm/MCXL14X.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL14X.FLM
   - path: devices/MCX/MCXL/MCXL142/arm/MCXL14X_S.FLM
     sha256: e3740be576cf02661bf197ad16ba01ee0e991fdd56f6086477f1091336c421a8
@@ -1372,7 +1372,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL142/arm/MCXL14X_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL14X_S.FLM
   - path: devices/MCX/MCXL/MCXL143/arm/MCXL14X.FLM
     sha256: 457460a502275ae9f1797b4e818b4265285dae3596f1ecb67a7e5c76f9287d5c
@@ -1382,7 +1382,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL143/arm/MCXL14X.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL14X.FLM
   - path: devices/MCX/MCXL/MCXL143/arm/MCXL14X_S.FLM
     sha256: e3740be576cf02661bf197ad16ba01ee0e991fdd56f6086477f1091336c421a8
@@ -1392,7 +1392,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL143/arm/MCXL14X_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL14X_S.FLM
   - path: devices/MCX/MCXL/MCXL144/arm/MCXL14X.FLM
     sha256: 457460a502275ae9f1797b4e818b4265285dae3596f1ecb67a7e5c76f9287d5c
@@ -1402,7 +1402,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL144/arm/MCXL14X.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL14X.FLM
   - path: devices/MCX/MCXL/MCXL144/arm/MCXL14X_S.FLM
     sha256: e3740be576cf02661bf197ad16ba01ee0e991fdd56f6086477f1091336c421a8
@@ -1412,7 +1412,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL144/arm/MCXL14X_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL14X_S.FLM
   - path: devices/MCX/MCXL/MCXL253/arm/MCXL25X.FLM
     sha256: 457460a502275ae9f1797b4e818b4265285dae3596f1ecb67a7e5c76f9287d5c
@@ -1422,7 +1422,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL253/arm/MCXL25X.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL25X.FLM
   - path: devices/MCX/MCXL/MCXL253/arm/MCXL25X_S.FLM
     sha256: e3740be576cf02661bf197ad16ba01ee0e991fdd56f6086477f1091336c421a8
@@ -1432,7 +1432,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL253/arm/MCXL25X_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL25X_S.FLM
   - path: devices/MCX/MCXL/MCXL254/arm/MCXL25X.FLM
     sha256: 457460a502275ae9f1797b4e818b4265285dae3596f1ecb67a7e5c76f9287d5c
@@ -1442,7 +1442,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL254/arm/MCXL25X.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL25X.FLM
   - path: devices/MCX/MCXL/MCXL254/arm/MCXL25X_S.FLM
     sha256: e3740be576cf02661bf197ad16ba01ee0e991fdd56f6086477f1091336c421a8
@@ -1452,7 +1452,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL254/arm/MCXL25X_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL25X_S.FLM
   - path: devices/MCX/MCXL/MCXL255/arm/MCXL25X.FLM
     sha256: 457460a502275ae9f1797b4e818b4265285dae3596f1ecb67a7e5c76f9287d5c
@@ -1462,7 +1462,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL255/arm/MCXL25X.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL25X.FLM
   - path: devices/MCX/MCXL/MCXL255/arm/MCXL25X_S.FLM
     sha256: e3740be576cf02661bf197ad16ba01ee0e991fdd56f6086477f1091336c421a8
@@ -1472,7 +1472,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL255/arm/MCXL25X_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXL25X_S.FLM
   - path: devices/MCX/MCXL/MCXL255/drivers/libadvc_cm0p.a
     sha256: a2bbd65e25a7f1f363c0a4ee6ac8b03084301e8970c7d2224186a5c38bad71a6
@@ -1482,7 +1482,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL255/drivers/libadvc_cm0p.a
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt libadvc_cm0p.a
   - path: devices/MCX/MCXL/MCXL255/drivers/libadvc_cm33.a
     sha256: cc487d00944870fabf7433ab60833b175e37fe46ffd6024831cb67fd654afa68
@@ -1492,7 +1492,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL255/drivers/libadvc_cm33.a
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt libadvc_cm33.a
   - path: devices/MCX/MCXL/MCXL255/drivers/mdk_advc_cm0p.lib
     sha256: 543c1594523b288e7ed65ad4a946c521b91add29324df6498e970d398e05a746
@@ -1502,7 +1502,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL255/drivers/mdk_advc_cm0p.lib
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt mdk_advc_cm0p.lib
   - path: devices/MCX/MCXL/MCXL255/drivers/mdk_advc_cm33.lib
     sha256: 873c1038b1b609739411551afb3f4261b7787b32fa94cc270dae159e96845cec
@@ -1512,7 +1512,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXL/MCXL255/drivers/mdk_advc_cm33.lib
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt mdk_advc_cm33.lib
   - path: devices/MCX/MCXN/MCXN235/arm/MCXN23X_512.FLM
     sha256: 3f93816dfa94e77d62ab1aaad8a1af3d74976e83e94ccf044f953dd091982e88
@@ -1522,7 +1522,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN235/arm/MCXN23X_512.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN23X_512.FLM
   - path: devices/MCX/MCXN/MCXN235/arm/MCXN23X_512_S.FLM
     sha256: b767fc25bb3fbff0fd5be9761caa3c45b22f5c329fa291aab86fe75ce9e2bc1a
@@ -1532,7 +1532,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN235/arm/MCXN23X_512_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN23X_512_S.FLM
   - path: devices/MCX/MCXN/MCXN236/arm/MCXN23X_1024.FLM
     sha256: abaa776663d6468b859e05ee0c7bc49cbbe7c7d529966d849447b522fc735ae3
@@ -1542,7 +1542,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN236/arm/MCXN23X_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN23X_1024.FLM
   - path: devices/MCX/MCXN/MCXN236/arm/MCXN23X_1024_S.FLM
     sha256: 0bd032ecff99a8443ac7175212ec2702d6952b924293c25b5fbd6afc31c0ed10
@@ -1552,7 +1552,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN236/arm/MCXN23X_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN23X_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN246/arm/MCXN9XX_1024.FLM
     sha256: 522d9329b8305b13713a2856ff8418578dce215fc470c329ddcdf9de9978b1e4
@@ -1562,7 +1562,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN246/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN246/arm/MCXN9XX_1024_S.FLM
     sha256: 80af28e70488c5b47bc63f424ef89a69713bd3aef09bcf4854cb0ed6347481fc
@@ -1572,7 +1572,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN246/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN246/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -1582,7 +1582,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN246/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN246/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -1592,7 +1592,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN246/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN246T/arm/MCXN9XX_1024.FLM
     sha256: faf84809012a5940c1f988c71722b33e02702fe770da6093a242653cd93e4d80
@@ -1602,7 +1602,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN246T/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN246T/arm/MCXN9XX_1024_S.FLM
     sha256: 583fb1d628b69c7fc1f4e84db909105c15295fa5d24b05a91fbddaff2ce868c0
@@ -1612,7 +1612,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN246T/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN247/arm/MCXN9XX_2048.FLM
     sha256: 67be44b5092b8ea5b2a8fdf6d890fd233c01da7b155dbcc25c3b1411c710d6f6
@@ -1622,7 +1622,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN247/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN247/arm/MCXN9XX_2048_S.FLM
     sha256: f61f99d83f8026c0f30f0e24ddd372a0c86ebb122f493a2649675611704d1e3d
@@ -1632,7 +1632,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN247/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN247/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -1642,7 +1642,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN247/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN247/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -1652,7 +1652,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN247/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN247T/arm/MCXN9XX_2048.FLM
     sha256: 09b78b3f7a6231e1a4fc5779a59fdee17beabbdf2266e86172bba1d7610f9b6b
@@ -1662,7 +1662,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN247T/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN247T/arm/MCXN9XX_2048_S.FLM
     sha256: 77f80de23eaa6049f1d146995bdd16cc2a26b5ec53ded0049975cb56bdde1388
@@ -1672,7 +1672,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN247T/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN526/arm/MCXN9XX_1024.FLM
     sha256: 522d9329b8305b13713a2856ff8418578dce215fc470c329ddcdf9de9978b1e4
@@ -1682,7 +1682,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN526/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN526/arm/MCXN9XX_1024_S.FLM
     sha256: 80af28e70488c5b47bc63f424ef89a69713bd3aef09bcf4854cb0ed6347481fc
@@ -1692,7 +1692,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN526/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN526/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -1702,7 +1702,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN526/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN526/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -1712,7 +1712,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN526/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN526T/arm/MCXN9XX_1024.FLM
     sha256: faf84809012a5940c1f988c71722b33e02702fe770da6093a242653cd93e4d80
@@ -1722,7 +1722,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN526T/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN526T/arm/MCXN9XX_1024_S.FLM
     sha256: 583fb1d628b69c7fc1f4e84db909105c15295fa5d24b05a91fbddaff2ce868c0
@@ -1732,7 +1732,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN526T/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN527/arm/MCXN9XX_2048.FLM
     sha256: 67be44b5092b8ea5b2a8fdf6d890fd233c01da7b155dbcc25c3b1411c710d6f6
@@ -1742,7 +1742,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN527/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN527/arm/MCXN9XX_2048_S.FLM
     sha256: f61f99d83f8026c0f30f0e24ddd372a0c86ebb122f493a2649675611704d1e3d
@@ -1752,7 +1752,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN527/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN527/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -1762,7 +1762,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN527/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN527/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -1772,7 +1772,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN527/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN527T/arm/MCXN9XX_2048.FLM
     sha256: 09b78b3f7a6231e1a4fc5779a59fdee17beabbdf2266e86172bba1d7610f9b6b
@@ -1782,7 +1782,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN527T/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN527T/arm/MCXN9XX_2048_S.FLM
     sha256: 77f80de23eaa6049f1d146995bdd16cc2a26b5ec53ded0049975cb56bdde1388
@@ -1792,7 +1792,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN527T/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN536/arm/MCXN9XX_1024.FLM
     sha256: 522d9329b8305b13713a2856ff8418578dce215fc470c329ddcdf9de9978b1e4
@@ -1802,7 +1802,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN536/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN536/arm/MCXN9XX_1024_S.FLM
     sha256: 80af28e70488c5b47bc63f424ef89a69713bd3aef09bcf4854cb0ed6347481fc
@@ -1812,7 +1812,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN536/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN536/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -1822,7 +1822,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN536/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN536/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -1832,7 +1832,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN536/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN536T/arm/MCXN9XX_1024.FLM
     sha256: faf84809012a5940c1f988c71722b33e02702fe770da6093a242653cd93e4d80
@@ -1842,7 +1842,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN536T/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN536T/arm/MCXN9XX_1024_S.FLM
     sha256: 583fb1d628b69c7fc1f4e84db909105c15295fa5d24b05a91fbddaff2ce868c0
@@ -1852,7 +1852,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN536T/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN537/arm/MCXN9XX_2048.FLM
     sha256: 67be44b5092b8ea5b2a8fdf6d890fd233c01da7b155dbcc25c3b1411c710d6f6
@@ -1862,7 +1862,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN537/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN537/arm/MCXN9XX_2048_S.FLM
     sha256: f61f99d83f8026c0f30f0e24ddd372a0c86ebb122f493a2649675611704d1e3d
@@ -1872,7 +1872,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN537/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN537/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -1882,7 +1882,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN537/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN537/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -1892,7 +1892,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN537/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN537T/arm/MCXN9XX_2048.FLM
     sha256: 09b78b3f7a6231e1a4fc5779a59fdee17beabbdf2266e86172bba1d7610f9b6b
@@ -1902,7 +1902,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN537T/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN537T/arm/MCXN9XX_2048_S.FLM
     sha256: 77f80de23eaa6049f1d146995bdd16cc2a26b5ec53ded0049975cb56bdde1388
@@ -1912,7 +1912,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN537T/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN546/arm/MCXN9XX_1024.FLM
     sha256: 522d9329b8305b13713a2856ff8418578dce215fc470c329ddcdf9de9978b1e4
@@ -1922,7 +1922,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN546/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN546/arm/MCXN9XX_1024_S.FLM
     sha256: 80af28e70488c5b47bc63f424ef89a69713bd3aef09bcf4854cb0ed6347481fc
@@ -1932,7 +1932,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN546/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN546/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -1942,7 +1942,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN546/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN546/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -1952,7 +1952,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN546/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN546T/arm/MCXN9XX_1024.FLM
     sha256: faf84809012a5940c1f988c71722b33e02702fe770da6093a242653cd93e4d80
@@ -1962,7 +1962,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN546T/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN546T/arm/MCXN9XX_1024_S.FLM
     sha256: 583fb1d628b69c7fc1f4e84db909105c15295fa5d24b05a91fbddaff2ce868c0
@@ -1972,7 +1972,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN546T/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN547/arm/MCXN9XX_2048.FLM
     sha256: 67be44b5092b8ea5b2a8fdf6d890fd233c01da7b155dbcc25c3b1411c710d6f6
@@ -1982,7 +1982,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN547/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN547/arm/MCXN9XX_2048_S.FLM
     sha256: f61f99d83f8026c0f30f0e24ddd372a0c86ebb122f493a2649675611704d1e3d
@@ -1992,7 +1992,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN547/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN547/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -2002,7 +2002,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN547/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN547/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -2012,7 +2012,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN547/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN547T/arm/MCXN9XX_2048.FLM
     sha256: 09b78b3f7a6231e1a4fc5779a59fdee17beabbdf2266e86172bba1d7610f9b6b
@@ -2022,7 +2022,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN547T/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN547T/arm/MCXN9XX_2048_S.FLM
     sha256: 77f80de23eaa6049f1d146995bdd16cc2a26b5ec53ded0049975cb56bdde1388
@@ -2032,7 +2032,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN547T/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN556S/arm/MCXN9XX_1024.FLM
     sha256: faf84809012a5940c1f988c71722b33e02702fe770da6093a242653cd93e4d80
@@ -2042,7 +2042,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN556S/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN556S/arm/MCXN9XX_1024_S.FLM
     sha256: 583fb1d628b69c7fc1f4e84db909105c15295fa5d24b05a91fbddaff2ce868c0
@@ -2052,7 +2052,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN556S/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN556T/arm/MCXN9XX_1024.FLM
     sha256: faf84809012a5940c1f988c71722b33e02702fe770da6093a242653cd93e4d80
@@ -2062,7 +2062,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN556T/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN556T/arm/MCXN9XX_1024_S.FLM
     sha256: 583fb1d628b69c7fc1f4e84db909105c15295fa5d24b05a91fbddaff2ce868c0
@@ -2072,7 +2072,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN556T/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN557S/arm/MCXN9XX_2048.FLM
     sha256: 09b78b3f7a6231e1a4fc5779a59fdee17beabbdf2266e86172bba1d7610f9b6b
@@ -2082,7 +2082,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN557S/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN557S/arm/MCXN9XX_2048_S.FLM
     sha256: 77f80de23eaa6049f1d146995bdd16cc2a26b5ec53ded0049975cb56bdde1388
@@ -2092,7 +2092,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN557S/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN557T/arm/MCXN9XX_2048.FLM
     sha256: 09b78b3f7a6231e1a4fc5779a59fdee17beabbdf2266e86172bba1d7610f9b6b
@@ -2102,7 +2102,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN557T/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN557T/arm/MCXN9XX_2048_S.FLM
     sha256: 77f80de23eaa6049f1d146995bdd16cc2a26b5ec53ded0049975cb56bdde1388
@@ -2112,7 +2112,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN557T/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN946/arm/MCXN9XX_1024.FLM
     sha256: 522d9329b8305b13713a2856ff8418578dce215fc470c329ddcdf9de9978b1e4
@@ -2122,7 +2122,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN946/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN946/arm/MCXN9XX_1024_S.FLM
     sha256: 80af28e70488c5b47bc63f424ef89a69713bd3aef09bcf4854cb0ed6347481fc
@@ -2132,7 +2132,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN946/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN946/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -2142,7 +2142,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN946/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN946/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -2152,7 +2152,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN946/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN946T/arm/MCXN9XX_1024.FLM
     sha256: faf84809012a5940c1f988c71722b33e02702fe770da6093a242653cd93e4d80
@@ -2162,7 +2162,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN946T/arm/MCXN9XX_1024.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024.FLM
   - path: devices/MCX/MCXN/MCXN946T/arm/MCXN9XX_1024_S.FLM
     sha256: 583fb1d628b69c7fc1f4e84db909105c15295fa5d24b05a91fbddaff2ce868c0
@@ -2172,7 +2172,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN946T/arm/MCXN9XX_1024_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_1024_S.FLM
   - path: devices/MCX/MCXN/MCXN947/arm/MCXN9XX_2048.FLM
     sha256: 67be44b5092b8ea5b2a8fdf6d890fd233c01da7b155dbcc25c3b1411c710d6f6
@@ -2182,7 +2182,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN947/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN947/arm/MCXN9XX_2048_S.FLM
     sha256: f61f99d83f8026c0f30f0e24ddd372a0c86ebb122f493a2649675611704d1e3d
@@ -2192,7 +2192,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN947/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXN/MCXN947/arm/MCXN9XX_W25Q64.FLM
     sha256: ae02b72284680444fe877a41a4218c720e0b7248efe9b79ab209f655af6d0fa0
@@ -2202,7 +2202,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN947/arm/MCXN9XX_W25Q64.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64.FLM
   - path: devices/MCX/MCXN/MCXN947/arm/MCXN9XX_W25Q64_S.FLM
     sha256: e2dd61e3c80336304211681cb28a69d1e1b25cba4b06e373293ab02026d28cbe
@@ -2212,7 +2212,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN947/arm/MCXN9XX_W25Q64_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_W25Q64_S.FLM
   - path: devices/MCX/MCXN/MCXN947T/arm/MCXN9XX_2048.FLM
     sha256: 09b78b3f7a6231e1a4fc5779a59fdee17beabbdf2266e86172bba1d7610f9b6b
@@ -2222,7 +2222,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN947T/arm/MCXN9XX_2048.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048.FLM
   - path: devices/MCX/MCXN/MCXN947T/arm/MCXN9XX_2048_S.FLM
     sha256: 77f80de23eaa6049f1d146995bdd16cc2a26b5ec53ded0049975cb56bdde1388
@@ -2232,7 +2232,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXN/MCXN947T/arm/MCXN9XX_2048_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXN9XX_2048_S.FLM
   - path: devices/MCX/MCXW/MCXW235/arm/MCXW235.FLM
     sha256: 358b4c38e3aa892c55db51cd7b1a953880403bff6dd7c8db970fa3e65cefb341
@@ -2242,7 +2242,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXW/MCXW235/arm/MCXW235.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXW235.FLM
   - path: devices/MCX/MCXW/MCXW235/arm/MCXW235_S.FLM
     sha256: 8fd2b1e11a89c538048d888b88f1443c5b94e935727545c222624b0ae6e9422b
@@ -2252,7 +2252,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXW/MCXW235/arm/MCXW235_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXW235_S.FLM
   - path: devices/MCX/MCXW/MCXW236/arm/MCXW236.FLM
     sha256: e5361685e0e93e039c975eb03414d04eebfd6c6e02bad6426abd86f48fb84063
@@ -2262,7 +2262,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXW/MCXW236/arm/MCXW236.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXW236.FLM
   - path: devices/MCX/MCXW/MCXW236/arm/MCXW236_S.FLM
     sha256: 8bbdb44052d891e5c245bc030f4ad53d2385502258c20028fc4f29f0c9109445
@@ -2272,7 +2272,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXW/MCXW236/arm/MCXW236_S.FLM
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt MCXW236_S.FLM
   - path: devices/MCX/MCXW/MCXW236/arm/libpower.a
     sha256: 6f662f41be52f8b65a4709ef81cbca8b827c83b584028ce90f4c0e53d4058172
@@ -2282,7 +2282,7 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXW/MCXW236/arm/libpower.a
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt libpower.a
   - path: devices/MCX/MCXW/MCXW236/arm/libpower_s.a
     sha256: 0ae2636c0d4c99b290fe80ad9c8e065085d432a08d8b3ba53701ecc5158b4ae1
@@ -2292,5 +2292,5 @@ blobs:
     fetcher: git
     url: https://github.com/nxp-mcuxpresso/mcux-devices-blobs
     repo-path: MCXW/MCXW236/arm/libpower_s.a
-    revision: main
+    revision: eaada10d70582b6f29d33b1bc5dea5c5face28ef
     description: mcux-devices-mcx prebuilt libpower_s.a
